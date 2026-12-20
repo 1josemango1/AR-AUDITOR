@@ -1,0 +1,240 @@
+{
+ "title": "REVISIÓN DE COMPRAS/SUBCONTRATACIONES DEL SAT",
+ "title_it": "RIESAME DELL'ACQUISTO / SUBCONTRATTO DEL SAT",
+ "revision": "Revisión 5 · 04/02/2020",
+ "sections": [
+  {
+   "n": 1,
+   "t": "Taller",
+   "items": [
+    {
+     "id": "1.1",
+     "t": "Limpieza y órden",
+     "w": 1
+    },
+    {
+     "id": "1.2",
+     "t": "Accesos al taller adecuados para las máquinas de Air-Rail",
+     "w": 1
+    },
+    {
+     "id": "1.3",
+     "t": "Taller con acceso rápido (<5min) a las máquinas a mantener",
+     "w": 1
+    },
+    {
+     "id": "1.4",
+     "t": "Zona de almacenamiento de repuestos",
+     "w": 1
+    },
+    {
+     "id": "1.5",
+     "t": "Las instalaciones del taller (eléctrica, neumática, climatización, etc) están en buen estado",
+     "w": 1
+    },
+    {
+     "id": "1.6",
+     "t": "Herramienta disponible suficiente",
+     "w": 1
+    },
+    {
+     "id": "1.7",
+     "t": "Órden de la herramienta (bancos de trabajo, panoplias, cajas)",
+     "w": 1
+    },
+    {
+     "id": "1.8",
+     "t": "Disponen de un Sistema de control de mantenimiento de la herramienta",
+     "w": 1
+    },
+    {
+     "id": "1.9",
+     "t": "Disponen de un Sistema de control de calibración de la herramienta",
+     "w": 1
+    },
+    {
+     "id": "1.10",
+     "t": "Las herramientas están identificadas con un código en la propia herramienta",
+     "w": 1
+    },
+    {
+     "id": "1.11",
+     "t": "Procedimientos de emergencia están visibles",
+     "w": 1
+    },
+    {
+     "id": "1.12",
+     "t": "Disponen de EPI´s y el personal los usa",
+     "w": 1
+    },
+    {
+     "id": "1.13",
+     "t": "Botiquín de primeros auxilios disponible y visible",
+     "w": 1
+    },
+    {
+     "id": "1.14",
+     "t": "Medios de extinción de incendios disponibles y con revisiones al día",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Vehículos de servicio",
+   "items": [
+    {
+     "id": "2.1",
+     "t": "Vehículos en buen estado",
+     "w": 1
+    },
+    {
+     "id": "2.2",
+     "t": "Vehículos suficientemente equipados",
+     "w": 1
+    },
+    {
+     "id": "2.3",
+     "t": "Vehículos rotulados con imagen corporativa",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Calidad y Medio Ambiente",
+   "items": [
+    {
+     "id": "3.1",
+     "t": "Disponen de certificado ISO9001 (indicar fecha certificado y alcance de la certificación). Adjuntar foto del certificado",
+     "w": 2
+    },
+    {
+     "id": "3.2",
+     "t": "Disponen de certificado ISO14001 (indicar fecha certificado y alcance de la certificación). Adjuntar foto del certificado",
+     "w": 2
+    },
+    {
+     "id": "3.3",
+     "t": "Otras certificaciones (indicar cuales)",
+     "w": 1
+    },
+    {
+     "id": "3.4",
+     "t": "Los residuos están correctamente identificados y segregados",
+     "w": 1
+    },
+    {
+     "id": "3.5",
+     "t": "Los residuos se entregan a un gestor debidamente autorizado",
+     "w": 1
+    },
+    {
+     "id": "3.6",
+     "t": "El proveedor dispone de una zona de almacenamiento de lubricantes (nuevos, no usados) separada, señalizada y que se considera adecuada",
+     "w": 1
+    },
+    {
+     "id": "3.7",
+     "t": "Las SDS (Safety Data Sheets) de los productos lubricantes almacenados están disponibles en papel para consulta por lo mecánicos",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Procedimientos de trabajo",
+   "items": [
+    {
+     "id": "4.1",
+     "t": "Disponen de procedimientos de trabajo para la realización de mantenimientos preventivos y correctivos",
+     "w": 1
+    },
+    {
+     "id": "4.2",
+     "t": "Disponen de un procedimiento de acopio de repuestos",
+     "w": 1
+    },
+    {
+     "id": "4.3",
+     "t": "Disponen de una persona especialmente dedicada a acopio de repuestos (a tiempo completo)",
+     "w": 1
+    },
+    {
+     "id": "4.4",
+     "t": "Disponen de un ERP que permite controlar órdenes de trabajos e imputación de horas de trabajo del personal",
+     "w": 3
+    },
+    {
+     "id": "4.5",
+     "t": "Disponen de manuales de las máquinas a mantener y están accesibles para los técnicos",
+     "w": 1
+    },
+    {
+     "id": "4.6",
+     "t": "Disponen de un GMAO (Software de Gestión de Mantenimiento Asistido por Ordenador). Indicar cuál",
+     "w": 3
+    },
+    {
+     "id": "4.7",
+     "t": "Disponen de KPI´s que permiten medir el desempeño del servicio (MTBF, MTTR, Tiempo de respuesta)",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Equipos de medida",
+   "items": [
+    {
+     "id": "5.1",
+     "t": "Disponen de un listado de equipos de medida",
+     "w": 1
+    },
+    {
+     "id": "5.2",
+     "t": "Disponen de un procedimiento de calibración de equipos de medida",
+     "w": 1
+    },
+    {
+     "id": "5.3",
+     "t": "Disponen de un procedimiento de verificación de equipos de medida",
+     "w": 1
+    },
+    {
+     "id": "5.4",
+     "t": "Disponen de un procedimiento de mantenimiento de equipos de medida",
+     "w": 1
+    },
+    {
+     "id": "5.5",
+     "t": "Hay evidencias de calibraciones o en su caso verificaciones de equipos de medida",
+     "w": 1
+    },
+    {
+     "id": "5.6",
+     "t": "Hay evidencias del mantenimiento de equipos de medida",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "service_fields": [
+  "Nº OT",
+  "Fecha",
+  "Marca",
+  "Modelo",
+  "Nº serie",
+  "Horómetro",
+  "Trabajos solicitados",
+  "Trabajos realizados"
+ ],
+ "service_checks": [
+  "¿Disponen de la documentación de la intervención (partes de trabajo, compras a subcontratas) correctamente archivada y accesible de manera rápida (<5min)?",
+  "Adjuntar evidencia de trabajos realizados",
+  "¿Deja máquina operativa?",
+  "¿Existen incidencias?"
+ ],
+ "service_weight": 5,
+ "max_services": 3
+}

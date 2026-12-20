@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AR Auditor · Entrando…</title>
+<style>body{margin:0;font:16px system-ui,sans-serif;background:#1f2d5d;color:#fff;display:grid;place-items:center;min-height:100vh}</style></head>
+<body><p id="m">Entrando con Microsoft…</p>
+<script src="msal-redirect-bridge.min.js"></script>
+<script>
+msalRedirectBridge.broadcastResponseToMainFrame().catch(function (e) {
+  document.getElementById('m').textContent = 'No se pudo completar el inicio de sesión: ' + (e && e.message ? e.message : e) + '. Vuelve a abrir AR Auditor.';
+});
+</script>
+</body>
+</html>
